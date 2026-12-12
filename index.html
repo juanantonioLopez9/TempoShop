@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f2f2f7"><title>TempoShop · Reto 10 · Batería</title><link rel="stylesheet" href="styles.css"></head>
+<body><main class="demo"><div class="phone-stage" id="phoneStage" aria-label="Prototipo interactivo TempoShop">
+<img class="screen-image" id="screenImage" src="assets/iphone-normal.png" alt="Producto Epiphone Les Paul en TempoShop">
+<button class="hotspot close-alert" id="closeAlert" aria-label="Cerrar aviso de batería baja"></button>
+<button class="hotspot open-gallery" id="openGallery" aria-label="Abrir más vistas en 2D"></button>
+<button class="hotspot open-camera" id="openCamera" aria-label="Abrir cámara de Realidad Aumentada"></button>
+<button class="hotspot return-product" id="returnProduct" aria-label="Volver al producto"></button>
+<section class="gallery-ui" id="galleryUI" aria-label="Carrusel de imágenes del instrumento">
+<div class="gallery-track" id="galleryTrack">
+<img class="gallery-image previous" id="previousImage" src="assets/gallery/back.png" alt="Vista trasera de la guitarra">
+<img class="gallery-image current" id="currentImage" src="assets/gallery/front.png" alt="Vista frontal de la guitarra">
+<img class="gallery-image next" id="nextImage" src="assets/gallery/side.png" alt="Vista lateral de la guitarra">
+</div><div class="gallery-count" id="galleryCount">1 / 3</div>
+<button class="gallery-arrow previous-arrow" id="previousArrow" aria-label="Imagen anterior"><span></span></button>
+<button class="gallery-arrow next-arrow" id="nextArrow" aria-label="Imagen siguiente"><span></span></button></section>
+<section class="camera-ui" id="cameraUI" aria-label="Cámara de Realidad Aumentada">
+<img class="camera-scene" src="assets/camera/image-35-7.png" alt="Vista de la guitarra mediante la cámara">
+<img class="camera-shutter" src="assets/camera/image-33-8.png" alt="">
+<img class="camera-frame" src="assets/camera/node-10.png" alt="">
+<button class="camera-back" id="cameraBack">Volver</button></section>
+<div class="charger-overlay" id="chargerOverlay" aria-live="polite"><div class="charger-dialog"><strong>Cargador conectado</strong><span>El dispositivo se está cargando.</span><div class="charger-action">Aceptar</div></div></div>
+</div><p class="hint" id="hint">La simulación comienza automáticamente.</p></main><script src="script.js"></script></body></html>
