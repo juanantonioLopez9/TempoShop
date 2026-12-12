@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#202124">
+  <title>TempoShop · MySpace · Conexión Wi-Fi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="demo">
+    <div class="phone" id="phone" aria-label="Prototipo MySpace con estados de conexión">
+      <img id="screen" class="screen" src="assets/normal.png" alt="MySpace con conexión normal">
+
+      <!-- Acciones sobre la pantalla exportada -->
+      <button id="scanButton" class="hotspot scan" aria-label="Escanear espacio"></button>
+      <button id="spacesButton" class="hotspot spaces" aria-label="Mis Espacios"></button>
+
+      <!-- Botones del aviso de conexión débil -->
+      <div id="weakAlertActions" class="actions weak-actions" aria-label="Opciones de conexión débil">
+        <button id="weakContinue" class="hotspot weak-continue" aria-label="Continuar"></button>
+        <button id="weakClose" class="hotspot weak-close" aria-label="Cerrar"></button>
+      </div>
+
+      <!-- Botones del aviso de desconexión -->
+      <div id="offlineAlertActions" class="actions offline-actions" aria-label="Opciones sin conexión">
+        <button id="offlineSpaces" class="hotspot offline-spaces" aria-label="Ir a Mis Espacios"></button>
+        <button id="offlineClose" class="hotspot offline-close" aria-label="Cerrar"></button>
+      </div>
+
+      <div id="scanLayer" class="scan-layer" aria-hidden="true">
+        <img src="assets/scanning.png" alt="Escaneando el espacio" class="scan-screen">
+        <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+        <p id="progressPercent" class="progress-percent">0 %</p>
+      </div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+    <p class="hint">Prototipo interactivo · MySpace</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

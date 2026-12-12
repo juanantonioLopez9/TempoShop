@@ -1,0 +1,32 @@
+TempoShop — MySpace Wi-Fi con control mediante Atajos
+
+INSTALACIÓN EN EL REPOSITORIO EXISTENTE
+1. Descomprime este ZIP.
+2. Sube la carpeta completa MySpace_WiFi a la raíz del repositorio GitHub Pages existente, junto a index.html.
+3. No reemplaces ni borres los archivos que ya tienes en la raíz: esta carpeta es independiente.
+4. Espera a que GitHub Pages publique los cambios.
+
+URLS PARA ATAJOS (sustituye el dominio/ruta si tu repositorio cambia):
+- Simular pérdida de Wi-Fi: https://juanantoniolopez9.github.io/TempoShop/MySpace_WiFi/?wifi=offline
+- Recuperar Wi-Fi: https://juanantoniolopez9.github.io/TempoShop/MySpace_WiFi/?wifi=normal
+- Opcional, conexión débil: https://juanantoniolopez9.github.io/TempoShop/MySpace_WiFi/?wifi=weak
+
+COMPORTAMIENTO
+- ?wifi=offline muestra directamente la pantalla MySpace sin conexión.
+- ?wifi=normal muestra MySpace normal.
+- ?wifi=weak muestra MySpace con conexión débil.
+- Sin parámetro conserva la simulación original por temporizadores, incluido el escaneo de 5 segundos.
+
+ATAJOS MANUALES
+Atajo «Simular pérdida de Wi-Fi»:
+1. Establecer Wi-Fi: Desactivar.
+2. Esperar: 2 segundos.
+3. Abrir URL: https://juanantoniolopez9.github.io/TempoShop/MySpace_WiFi/?wifi=offline
+
+Atajo «Recuperar Wi-Fi»:
+1. Establecer Wi-Fi: Activar.
+2. Esperar: 3 segundos.
+3. Abrir URL: https://juanantoniolopez9.github.io/TempoShop/MySpace_WiFi/?wifi=normal
+
+IMPORTANTE
+La URL fuerza el estado visual de la demostración. Desactivar Wi-Fi no implica que el iPhone se quede sin Internet si los datos móviles están activos. Esta es una simulación del estado de conectividad, no una medición de intensidad de señal ni una detección real de pérdida de Internet.
