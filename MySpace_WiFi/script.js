@@ -122,8 +122,9 @@
   const wifiMode = new URLSearchParams(window.location.search).get("wifi");
 
   if (wifiMode === "offline") {
-    setState("offline");
-    showToast("Sin conexión a Internet");
+    // Atajos fuerza primero el aviso visible; al cerrarlo se muestra
+    // el estado de MySpace sin conexión.
+    setState("offlineAlert");
   } else if (wifiMode === "normal") {
     setState("normal");
   } else if (wifiMode === "weak") {
